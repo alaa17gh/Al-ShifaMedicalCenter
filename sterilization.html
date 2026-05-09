@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Al-Shifa CSSD — Central Sterile Supply Department with ISO-compliant sterilization processes protecting patient safety." />
+  <meta name="i18n-page-title" content="sterilization.page_title" />
+  <title>Sterilization & CSSD | Al-Shifa Medical Center</title>
+  <link id="font-en" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" />
+  <link id="font-ar" rel="stylesheet" disabled href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;900&display=swap" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" /><link rel="stylesheet" href="pages.css" /><link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><div class="logo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="logo-text"><span class="logo-name" data-i18n="common.hospital_name">Al-Shifa Medical Center</span><span class="logo-tagline" data-i18n="common.hospital_tagline">Excellence in Healthcare</span></div></a>
+    <nav class="primary-nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+      <a href="clinics.html" class="nav-link" data-i18n="nav.clinics">Clinics</a>
+      <div class="nav-dropdown">
+        <button class="nav-link" aria-haspopup="true"><span data-i18n="nav.departments">Departments</span><i data-lucide="chevron-down" width="14" height="14" class="chevron"></i></button>
+        <div class="dropdown-menu" role="menu">
+          <a href="emergency.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="siren" width="16" height="16"></i></span><span data-i18n="nav.dept_emergency">Emergency</span></a>
+          <a href="labs.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="flask-conical" width="16" height="16"></i></span><span data-i18n="nav.dept_labs">Laboratories</span></a>
+          <a href="radiology.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="scan" width="16" height="16"></i></span><span data-i18n="nav.dept_radiology">Radiology</span></a>
+          <a href="operating-rooms.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="scissors" width="16" height="16"></i></span><span data-i18n="nav.dept_or">Operating Rooms</span></a>
+          <a href="rooms.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="bed" width="16" height="16"></i></span><span data-i18n="nav.dept_rooms">Patient Rooms</span></a>
+          <a href="pharmacy.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="pill" width="16" height="16"></i></span><span data-i18n="nav.dept_pharmacy">Pharmacy</span></a>
+          <a href="nutrition.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="salad" width="16" height="16"></i></span><span data-i18n="nav.dept_nutrition">Nutrition</span></a>
+          <a href="sterilization.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="shield-check" width="16" height="16"></i></span><span data-i18n="nav.dept_sterilization">Sterilization</span></a>
+          <a href="admin.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="building-2" width="16" height="16"></i></span><span data-i18n="nav.dept_admin">Administration</span></a>
+          <a href="info.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="info" width="16" height="16"></i></span><span data-i18n="nav.dept_info">Information Desk</span></a>
+        </div>
+      </div>
+      <a href="doctors.html" class="nav-link" data-i18n="nav.doctors">Doctors</a>
+      <a href="appointments.html" class="nav-link" data-i18n="nav.appointments">Appointments</a>
+      <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="appointments.html" class="btn btn-primary btn-sm"><i data-lucide="calendar-plus" width="14" height="14"></i><span data-i18n="common.book_appointment">Book Appointment</span></a>
+      <button class="lang-btn">عربي</button>
+      <button class="dark-btn" aria-pressed="false"><i data-lucide="sun" width="16" height="16" data-icon-sun></i><i data-lucide="moon" width="16" height="16" data-icon-moon style="display:none"></i></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><i data-lucide="menu" width="20" height="20"></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true">
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-header"><a href="index.html" class="logo"><div class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="logo-text"><span class="logo-name" data-i18n="common.hospital_name">Al-Shifa Medical Center</span></div></a><button class="mobile-close"><i data-lucide="x" width="18" height="18"></i></button></div>
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a><a href="about.html" class="mobile-nav-link" data-i18n="nav.about">About</a><a href="clinics.html" class="mobile-nav-link" data-i18n="nav.clinics">Clinics</a><a href="doctors.html" class="mobile-nav-link" data-i18n="nav.doctors">Doctors</a><a href="appointments.html" class="mobile-nav-link" data-i18n="nav.appointments">Appointments</a><a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+      <p class="mobile-nav-group-title" data-i18n="nav.departments">Departments</p>
+      <a href="emergency.html" class="mobile-nav-link" data-i18n="nav.dept_emergency">Emergency</a><a href="labs.html" class="mobile-nav-link" data-i18n="nav.dept_labs">Laboratories</a><a href="radiology.html" class="mobile-nav-link" data-i18n="nav.dept_radiology">Radiology</a><a href="operating-rooms.html" class="mobile-nav-link" data-i18n="nav.dept_or">Operating Rooms</a><a href="rooms.html" class="mobile-nav-link" data-i18n="nav.dept_rooms">Patient Rooms</a><a href="pharmacy.html" class="mobile-nav-link" data-i18n="nav.dept_pharmacy">Pharmacy</a><a href="nutrition.html" class="mobile-nav-link" data-i18n="nav.dept_nutrition">Nutrition</a><a href="sterilization.html" class="mobile-nav-link active" data-i18n="nav.dept_sterilization">Sterilization</a><a href="admin.html" class="mobile-nav-link" data-i18n="nav.dept_admin">Administration</a><a href="info.html" class="mobile-nav-link" data-i18n="nav.dept_info">Information Desk</a>
+    </nav>
+    <div class="mobile-nav-actions"><button class="lang-btn">عربي</button><button class="dark-btn" aria-pressed="false"><i data-lucide="sun" width="16" height="16" data-icon-sun></i><i data-lucide="moon" width="16" height="16" data-icon-moon style="display:none"></i></button><a href="appointments.html" class="btn btn-primary btn-sm"><i data-lucide="calendar-plus" width="14" height="14"></i><span data-i18n="common.book_appointment">Book</span></a></div>
+  </div>
+</div>
+
+<main id="main-content">
+  <section class="page-hero">
+    <div class="container page-hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span class="breadcrumb-sep"><i data-lucide="chevron-right" width="14" height="14"></i></span><span data-i18n="nav.dept_sterilization">Sterilization</span></nav>
+      <div class="page-hero-label" data-i18n="common.page_hero_subtitle">Al-Shifa Medical Center</div>
+      <h1 class="page-hero-title" data-i18n="sterilization.hero_title">Sterilization &amp; CSSD</h1>
+      <p class="page-hero-subtitle" data-i18n="sterilization.hero_subtitle">Invisible protection — the foundation of patient safety at Al-Shifa.</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="dept-intro">
+        <div class="dept-intro-img reveal">
+          <img src="https://images.unsplash.com/photo-1583912267550-d974b6e69cc8?w=900&q=80" alt="CSSD sterilization equipment" loading="lazy" />
+        </div>
+        <div class="reveal reveal-delay-2">
+          <span class="section-label"><i data-lucide="shield-check" width="12" height="12"></i>&nbsp;<span data-i18n="nav.dept_sterilization">Sterilization</span></span>
+          <h2 class="section-title" data-i18n="sterilization.intro_title">Central Sterile Supply Department</h2>
+          <p class="dept-lead-text" data-i18n="sterilization.intro_text">Our CSSD operates 24/7 to decontaminate, sterilize, and distribute surgical instruments and medical devices across all departments. We follow ISO 13485 and EN 285 standards for every cycle.</p>
+          <div class="feature-list">
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>ISO 13485 certified quality management system</span></div>
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>EN 285 compliant large steam sterilizers</span></div>
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>Full instrument tracking via barcode system</span></div>
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>Monthly biological spore tests — 100% pass rate</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-STEP PROCESS -->
+  <section class="section" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label"><i data-lucide="repeat" width="12" height="12"></i>&nbsp;Sterilization Workflow</span>
+        <h2 class="section-title" id="process-heading" data-i18n="sterilization.process_title">Our Sterilization Process</h2>
+        <p class="section-subtitle">Every instrument follows a validated four-step cycle before it returns to the clinical area.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <div class="process-step-num">1</div>
+          <h3 class="process-step-title" data-i18n="sterilization.step_1_title">Decontamination</h3>
+          <p class="process-step-text" data-i18n="sterilization.step_1_desc">All instruments are pre-cleaned, enzymatically soaked, and processed through automated washer-disinfectors.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-1">
+          <div class="process-step-num">2</div>
+          <h3 class="process-step-title" data-i18n="sterilization.step_2_title">Inspection &amp; Assembly</h3>
+          <p class="process-step-text" data-i18n="sterilization.step_2_desc">Clean instruments are inspected for damage, assembled into procedure-specific trays, and wrapped for sterilization.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="process-step-num">3</div>
+          <h3 class="process-step-title" data-i18n="sterilization.step_3_title">Sterilization</h3>
+          <p class="process-step-text" data-i18n="sterilization.step_3_desc">Steam autoclaving (134°C) is the primary method. Ethylene oxide and hydrogen peroxide plasma are used for heat-sensitive items.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="process-step-num">4</div>
+          <h3 class="process-step-title" data-i18n="sterilization.step_4_title">Release &amp; Distribution</h3>
+          <p class="process-step-text" data-i18n="sterilization.step_4_desc">Every sterile pack is batch-recorded, logged in the tracking system, and distributed to the appropriate department or OR suite.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHODS -->
+  <section class="section section--alt" aria-labelledby="methods-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label"><i data-lucide="zap" width="12" height="12"></i>&nbsp;Sterilization Methods</span>
+        <h2 class="section-title" id="methods-heading">Sterilization Methods</h2>
+        <p class="section-subtitle">Three validated methods ensure every type of instrument is processed safely and effectively.</p>
+      </div>
+      <div class="method-grid">
+        <div class="method-card reveal">
+          <div class="method-icon mi--steam"><i data-lucide="wind" width="28" height="28"></i></div>
+          <h3 class="method-title" data-i18n="sterilization.method_steam_title">Steam Sterilization</h3>
+          <p class="method-desc" data-i18n="sterilization.method_steam_desc">High-pressure steam autoclaves for the majority of surgical instruments and textiles.</p>
+          <div style="margin-top:auto;padding-top:var(--space-3);display:flex;gap:var(--space-2);flex-wrap:wrap;">
+            <span class="badge badge-primary">134°C / 3 bar</span>
+            <span class="badge badge-primary">Primary method</span>
+          </div>
+        </div>
+        <div class="method-card reveal reveal-delay-1">
+          <div class="method-icon mi--plasma"><i data-lucide="atom" width="28" height="28"></i></div>
+          <h3 class="method-title" data-i18n="sterilization.method_plasma_title">Hydrogen Peroxide Plasma</h3>
+          <p class="method-desc" data-i18n="sterilization.method_plasma_desc">Low-temperature sterilization for heat- and moisture-sensitive equipment such as scopes and electronics.</p>
+          <div style="margin-top:auto;padding-top:var(--space-3);display:flex;gap:var(--space-2);flex-wrap:wrap;">
+            <span class="badge" style="background:rgba(74,20,140,.1);color:#4A148C;">Low temperature</span>
+            <span class="badge" style="background:rgba(74,20,140,.1);color:#4A148C;">Scopes &amp; optics</span>
+          </div>
+        </div>
+        <div class="method-card reveal reveal-delay-2">
+          <div class="method-icon mi--eto"><i data-lucide="flask-conical" width="28" height="28"></i></div>
+          <h3 class="method-title" data-i18n="sterilization.method_eto_title">Ethylene Oxide</h3>
+          <p class="method-desc" data-i18n="sterilization.method_eto_desc">Used for specialized medical devices that cannot withstand heat or moisture.</p>
+          <div style="margin-top:auto;padding-top:var(--space-3);display:flex;gap:var(--space-2);flex-wrap:wrap;">
+            <span class="badge badge-secondary">Heat-sensitive</span>
+            <span class="badge badge-secondary">Complex devices</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALITY -->
+  <section class="section" aria-labelledby="quality-heading">
+    <div class="container">
+      <div class="section-header section-header--center" style="margin-bottom:var(--space-10);">
+        <span class="section-label"><i data-lucide="award" width="12" height="12"></i>&nbsp;Quality Assurance</span>
+        <h2 class="section-title" id="quality-heading" data-i18n="sterilization.quality_title">Quality &amp; Compliance</h2>
+        <p class="section-subtitle" data-i18n="sterilization.quality_text">Every sterilization cycle is documented with physical, chemical, and biological indicators for full traceability.</p>
+      </div>
+      <div class="quality-wrap reveal">
+        <div class="quality-img">
+          <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=800&q=80" alt="Quality control sterilization testing" loading="lazy" />
+        </div>
+        <div class="quality-body">
+          <h3 style="font-size:var(--text-2xl);font-weight:var(--weight-bold);color:var(--color-text-primary);">Documented Every Step</h3>
+          <p style="font-size:var(--text-sm);color:var(--color-text-secondary);line-height:var(--leading-relaxed);">We use physical, chemical, and biological indicators on every load. Monthly Bowie-Dick and spore tests provide an additional layer of assurance, and all records are retained for full regulatory traceability.</p>
+          <div class="quality-stat-row">
+            <div class="quality-stat"><div class="quality-stat-val">100%</div><div class="quality-stat-label">Biological indicator pass rate</div></div>
+            <div class="quality-stat"><div class="quality-stat-val">24/7</div><div class="quality-stat-label">CSSD operation</div></div>
+            <div class="quality-stat"><div class="quality-stat-val">ISO</div><div class="quality-stat-label">13485 certified</div></div>
+            <div class="quality-stat"><div class="quality-stat-val">EN 285</div><div class="quality-stat-label">Steam sterilizer standard</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" aria-labelledby="cta-ster">
+    <div class="container cta-content reveal">
+      <h2 class="cta-title" id="cta-ster" data-i18n="home.cta_title">Ready to Take the Next Step?</h2>
+      <p class="cta-subtitle">Questions about our sterilization standards or safety protocols? We're happy to help.</p>
+      <div class="cta-actions">
+        <a href="appointments.html" class="btn btn-cta btn-lg"><i data-lucide="calendar-plus" width="18" height="18"></i><span data-i18n="common.book_appointment">Book Appointment</span></a>
+        <a href="contact.html" class="btn btn-outline-white btn-lg"><i data-lucide="phone" width="18" height="18"></i><span data-i18n="nav.contact">Contact Us</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo" style="margin-bottom:var(--space-4);display:inline-flex;"><div class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="logo-text"><span class="logo-name" data-i18n="common.hospital_name">Al-Shifa Medical Center</span><span class="logo-tagline" data-i18n="common.hospital_tagline">Excellence in Healthcare</span></div></a><p class="footer-desc" data-i18n="about.intro_text">Providing world-class healthcare since 1995.</p><div class="footer-contact-row"><i data-lucide="map-pin" width="14" height="14"></i><span data-i18n="common.footer_address">Doctors' Street, Al-Harithiya, Baghdad, Iraq</span></div><div class="footer-contact-row"><i data-lucide="phone" width="14" height="14"></i><span data-i18n="common.footer_phone">+9647712345678</span></div><div class="footer-contact-row"><i data-lucide="mail" width="14" height="14"></i><span data-i18n="common.footer_email">info@alshifa-hospital.com</span></div><div class="footer-social" aria-label="Social media links"><a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" class="social-btn" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a><a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+      <div><h3 class="footer-col-title" data-i18n="common.footer_links_title">Quick Links</h3><ul class="footer-links"><li><a href="index.html" class="footer-link" data-i18n="nav.home">Home</a></li><li><a href="about.html" class="footer-link" data-i18n="nav.about">About</a></li><li><a href="clinics.html" class="footer-link" data-i18n="nav.clinics">Clinics</a></li><li><a href="doctors.html" class="footer-link" data-i18n="nav.doctors">Doctors</a></li><li><a href="appointments.html" class="footer-link" data-i18n="nav.appointments">Appointments</a></li><li><a href="contact.html" class="footer-link" data-i18n="nav.contact">Contact</a></li></ul></div>
+      <div><h3 class="footer-col-title" data-i18n="common.footer_services_title">Our Services</h3><ul class="footer-links"><li><a href="emergency.html" class="footer-link" data-i18n="nav.dept_emergency">Emergency</a></li><li><a href="labs.html" class="footer-link" data-i18n="nav.dept_labs">Laboratories</a></li><li><a href="radiology.html" class="footer-link" data-i18n="nav.dept_radiology">Radiology</a></li><li><a href="operating-rooms.html" class="footer-link" data-i18n="nav.dept_or">Operating Rooms</a></li><li><a href="pharmacy.html" class="footer-link" data-i18n="nav.dept_pharmacy">Pharmacy</a></li><li><a href="rooms.html" class="footer-link" data-i18n="nav.dept_rooms">Patient Rooms</a></li></ul></div>
+      <div><h3 class="footer-col-title" data-i18n="common.working_hours">Hours</h3><div class="footer-hours-row"><div class="footer-hours-item"><span class="footer-hours-label" data-i18n="common.hours_weekdays">Sun – Thu: 8:00 AM – 10:00 PM</span></div><div class="footer-hours-item" style="margin-top:var(--space-2);"><span class="footer-hours-label" data-i18n="common.hours_weekend">Fri – Sat: 9:00 AM – 5:00 PM</span></div><div class="footer-hours-item" style="margin-top:var(--space-2);"><span class="footer-hours-label" style="color:#80DEEA;" data-i18n="common.hours_emergency">Emergency: 24 / 7</span></div></div><div style="margin-top:var(--space-6);"><a href="appointments.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;"><i data-lucide="calendar-plus" width="14" height="14"></i><span data-i18n="common.book_appointment">Book</span></a></div></div>
+    </div>
+    <div class="footer-bottom"><span data-i18n="common.footer_copy">© 2025 Al-Shifa Medical Center. All Rights Reserved.</span><div class="footer-bottom-links"><a href="privacy.html" class="footer-bottom-link">Privacy Policy</a><a href="terms.html" class="footer-bottom-link">Terms of Use</a><a href="#" class="footer-bottom-link">Sitemap</a></div></div>
+  </div>
+</footer>
+<button class="back-to-top" aria-label="Back to top"><i data-lucide="chevron-up" width="20" height="20"></i></button>
+<script>lucide.createIcons();document.addEventListener('langchange',function(){lucide.createIcons();});</script>
+<script src="lang.js"></script><script src="main.js"></script>
+</body>
+</html>

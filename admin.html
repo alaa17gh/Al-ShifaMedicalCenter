@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Al-Shifa Medical Center Administration — meet our leadership team and 6 administrative departments managing Baghdad's premier hospital." />
+  <meta name="i18n-page-title" content="admin.page_title" />
+  <title>Administration | Al-Shifa Medical Center</title>
+  <link id="font-en" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" />
+  <link id="font-ar" rel="stylesheet" disabled href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;900&display=swap" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" /><link rel="stylesheet" href="pages.css" /><link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><div class="logo-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="logo-text"><span class="logo-name" data-i18n="common.hospital_name">Al-Shifa Medical Center</span><span class="logo-tagline" data-i18n="common.hospital_tagline">Excellence in Healthcare</span></div></a>
+    <nav class="primary-nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+      <a href="clinics.html" class="nav-link" data-i18n="nav.clinics">Clinics</a>
+      <div class="nav-dropdown">
+        <button class="nav-link" aria-haspopup="true"><span data-i18n="nav.departments">Departments</span><i data-lucide="chevron-down" width="14" height="14" class="chevron"></i></button>
+        <div class="dropdown-menu" role="menu">
+          <a href="emergency.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="siren" width="16" height="16"></i></span><span data-i18n="nav.dept_emergency">Emergency</span></a>
+          <a href="labs.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="flask-conical" width="16" height="16"></i></span><span data-i18n="nav.dept_labs">Laboratories</span></a>
+          <a href="radiology.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="scan" width="16" height="16"></i></span><span data-i18n="nav.dept_radiology">Radiology</span></a>
+          <a href="operating-rooms.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="scissors" width="16" height="16"></i></span><span data-i18n="nav.dept_or">Operating Rooms</span></a>
+          <a href="rooms.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="bed" width="16" height="16"></i></span><span data-i18n="nav.dept_rooms">Patient Rooms</span></a>
+          <a href="pharmacy.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="pill" width="16" height="16"></i></span><span data-i18n="nav.dept_pharmacy">Pharmacy</span></a>
+          <a href="nutrition.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="salad" width="16" height="16"></i></span><span data-i18n="nav.dept_nutrition">Nutrition</span></a>
+          <a href="sterilization.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="shield-check" width="16" height="16"></i></span><span data-i18n="nav.dept_sterilization">Sterilization</span></a>
+          <a href="admin.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="building-2" width="16" height="16"></i></span><span data-i18n="nav.dept_admin">Administration</span></a>
+          <a href="info.html" class="dropdown-item" role="menuitem"><span class="item-icon"><i data-lucide="info" width="16" height="16"></i></span><span data-i18n="nav.dept_info">Information Desk</span></a>
+        </div>
+      </div>
+      <a href="doctors.html" class="nav-link" data-i18n="nav.doctors">Doctors</a>
+      <a href="appointments.html" class="nav-link" data-i18n="nav.appointments">Appointments</a>
+      <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="appointments.html" class="btn btn-primary btn-sm"><i data-lucide="calendar-plus" width="14" height="14"></i><span data-i18n="common.book_appointment">Book Appointment</span></a>
+      <button class="lang-btn">عربي</button>
+      <button class="dark-btn" aria-pressed="false"><i data-lucide="sun" width="16" height="16" data-icon-sun></i><i data-lucide="moon" width="16" height="16" data-icon-moon style="display:none"></i></button>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><i data-lucide="menu" width="20" height="20"></i></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true">
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-header"><a href="index.html" class="logo"><div class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="logo-text"><span class="logo-name" data-i18n="common.hospital_name">Al-Shifa Medical Center</span></div></a><button class="mobile-close"><i data-lucide="x" width="18" height="18"></i></button></div>
+    <nav class="mobile-nav-links">
+      <a href="index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a><a href="about.html" class="mobile-nav-link" data-i18n="nav.about">About</a><a href="clinics.html" class="mobile-nav-link" data-i18n="nav.clinics">Clinics</a><a href="doctors.html" class="mobile-nav-link" data-i18n="nav.doctors">Doctors</a><a href="appointments.html" class="mobile-nav-link" data-i18n="nav.appointments">Appointments</a><a href="contact.html" class="mobile-nav-link" data-i18n="nav.contact">Contact</a>
+      <p class="mobile-nav-group-title" data-i18n="nav.departments">Departments</p>
+      <a href="emergency.html" class="mobile-nav-link" data-i18n="nav.dept_emergency">Emergency</a><a href="labs.html" class="mobile-nav-link" data-i18n="nav.dept_labs">Laboratories</a><a href="radiology.html" class="mobile-nav-link" data-i18n="nav.dept_radiology">Radiology</a><a href="operating-rooms.html" class="mobile-nav-link" data-i18n="nav.dept_or">Operating Rooms</a><a href="rooms.html" class="mobile-nav-link" data-i18n="nav.dept_rooms">Patient Rooms</a><a href="pharmacy.html" class="mobile-nav-link" data-i18n="nav.dept_pharmacy">Pharmacy</a><a href="nutrition.html" class="mobile-nav-link" data-i18n="nav.dept_nutrition">Nutrition</a><a href="sterilization.html" class="mobile-nav-link" data-i18n="nav.dept_sterilization">Sterilization</a><a href="admin.html" class="mobile-nav-link active" data-i18n="nav.dept_admin">Administration</a><a href="info.html" class="mobile-nav-link" data-i18n="nav.dept_info">Information Desk</a>
+    </nav>
+    <div class="mobile-nav-actions"><button class="lang-btn">عربي</button><button class="dark-btn" aria-pressed="false"><i data-lucide="sun" width="16" height="16" data-icon-sun></i><i data-lucide="moon" width="16" height="16" data-icon-moon style="display:none"></i></button><a href="appointments.html" class="btn btn-primary btn-sm"><i data-lucide="calendar-plus" width="14" height="14"></i><span data-i18n="common.book_appointment">Book</span></a></div>
+  </div>
+</div>
+
+<main id="main-content">
+  <section class="page-hero">
+    <div class="container page-hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html" data-i18n="nav.home">Home</a><span class="breadcrumb-sep"><i data-lucide="chevron-right" width="14" height="14"></i></span><span data-i18n="nav.dept_admin">Administration</span></nav>
+      <div class="page-hero-label" data-i18n="common.page_hero_subtitle">Al-Shifa Medical Center</div>
+      <h1 class="page-hero-title" data-i18n="admin.hero_title">Administration</h1>
+      <p class="page-hero-subtitle" data-i18n="admin.hero_subtitle">The operational backbone ensuring smooth, efficient hospital services.</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="dept-intro">
+        <div class="dept-intro-img reveal">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80" alt="Hospital administration office" loading="lazy" />
+        </div>
+        <div class="reveal reveal-delay-2">
+          <span class="section-label"><i data-lucide="building-2" width="12" height="12"></i>&nbsp;<span data-i18n="nav.dept_admin">Administration</span></span>
+          <h2 class="section-title" data-i18n="admin.intro_title">How We Operate</h2>
+          <p class="dept-lead-text" data-i18n="admin.intro_text">Our administrative departments work seamlessly behind the scenes to ensure that every clinical and non-clinical function runs with precision, transparency, and care.</p>
+          <div class="feature-list">
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>800+ healthcare professionals supported</span></div>
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>Direct billing with all major insurers</span></div>
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>Fully electronic health record system (EHR)</span></div>
+            <div class="feature-item"><span class="feature-check"><i data-lucide="check" width="12" height="12"></i></span><span>JCI-compliant governance &amp; quality standards</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN DEPARTMENTS -->
+  <section class="section" aria-labelledby="admin-depts-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label"><i data-lucide="layers" width="12" height="12"></i>&nbsp;Departments</span>
+        <h2 class="section-title" id="admin-depts-heading">Administrative Departments</h2>
+        <p class="section-subtitle">Six core departments that keep Al-Shifa running at its best every single day.</p>
+      </div>
+      <div class="admin-grid">
+        <div class="admin-card ac--1 reveal">
+          <div class="admin-icon ai--1"><i data-lucide="users" width="24" height="24"></i></div>
+          <h3 class="admin-card-title" data-i18n="admin.dept_hr_title">Human Resources</h3>
+          <p class="admin-card-desc" data-i18n="admin.dept_hr_desc">The HR department recruits, develops, and supports our diverse team of over 800 healthcare professionals. We are committed to fostering a positive, inclusive, and high-performance workplace culture.</p>
+        </div>
+        <div class="admin-card ac--2 reveal reveal-delay-1">
+          <div class="admin-icon ai--2"><i data-lucide="receipt" width="24" height="24"></i></div>
+          <h3 class="admin-card-title" data-i18n="admin.dept_finance_title">Finance &amp; Billing</h3>
+          <p class="admin-card-desc" data-i18n="admin.dept_finance_desc">Our finance team manages billing, insurance claims, budgeting, and financial reporting with full transparency. We work with all major insurance providers to simplify the payment process for patients.</p>
+        </div>
+        <div class="admin-card ac--3 reveal reveal-delay-2">
+          <div class="admin-icon ai--3"><i data-lucide="briefcase" width="24" height="24"></i></div>
+          <h3 class="admin-card-title" data-i18n="admin.dept_mgmt_title">Hospital Management</h3>
+          <p class="admin-card-desc" data-i18n="admin.dept_mgmt_desc">The executive management team sets strategic direction, ensures regulatory compliance, and leads continuous improvement initiatives across all departments.</p>
+        </div>
+        <div class="admin-card ac--4 reveal">
+          <div class="admin-icon ai--4"><i data-lucide="door-open" width="24" height="24"></i></div>
+          <h3 class="admin-card-title" data-i18n="admin.dept_reception_title">Reception &amp; Front Desk</h3>
+          <p class="admin-card-desc" data-i18n="admin.dept_reception_desc">Our friendly reception team is the first point of contact for every visitor and patient. We assist with registration, directions, inquiries, and general support 7 days a week.</p>
+        </div>
+        <div class="admin-card ac--5 reveal reveal-delay-1">
+          <div class="admin-icon ai--5"><i data-lucide="monitor-check" width="24" height="24"></i></div>
+          <h3 class="admin-card-title" data-i18n="admin.dept_it_title">Information Technology</h3>
+          <p class="admin-card-desc" data-i18n="admin.dept_it_desc">The IT department maintains our electronic health record systems, hospital network infrastructure, and cybersecurity protocols to protect patient data.</p>
+        </div>
+        <div class="admin-card ac--6 reveal reveal-delay-2">
+          <div class="admin-icon ai--6"><i data-lucide="package" width="24" height="24"></i></div>
+          <h3 class="admin-card-title" data-i18n="admin.dept_supply_title">Supply &amp; Procurement</h3>
+          <p class="admin-card-desc" data-i18n="admin.dept_supply_desc">We manage the procurement of medical supplies, equipment, and consumables, ensuring all departments are fully stocked and compliant with quality standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADERSHIP -->
+  <section class="section section--alt" aria-labelledby="leadership-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label"><i data-lucide="star" width="12" height="12"></i>&nbsp;Leadership</span>
+        <h2 class="section-title" id="leadership-heading" data-i18n="admin.team_title">Leadership Team</h2>
+        <p class="section-subtitle">Visionary leaders guiding Al-Shifa toward excellence in healthcare delivery.</p>
+      </div>
+      <div class="leader-grid">
+        <div class="leader-card reveal">
+          <div class="leader-img-wrap">
+            <img src="https://randomuser.me/api/portraits/men/52.jpg" alt="Dr. Mahmoud Al-Hashimi — Chief Executive Officer" loading="lazy" />
+          </div>
+          <div class="leader-body">
+            <div class="leader-name" data-i18n="admin.ceo_name">Dr. Mahmoud Al-Hashimi</div>
+            <div class="leader-title" data-i18n="admin.ceo_title">Chief Executive Officer</div>
+          </div>
+        </div>
+        <div class="leader-card reveal reveal-delay-1">
+          <div class="leader-img-wrap">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dr. Basma Al-Jaberi — Chief Medical Officer" loading="lazy" />
+          </div>
+          <div class="leader-body">
+            <div class="leader-name" data-i18n="admin.cmo_name">Dr. Basma Al-Jaberi</div>
+            <div class="leader-title" data-i18n="admin.cmo_title">Chief Medical Officer</div>
+          </div>
+        </div>
+        <div class="leader-card reveal reveal-delay-2">
+          <div class="leader-img-wrap">
+            <img src="https://randomuser.me/api/portraits/women/63.jpg" alt="Mrs. Zainab Al-Rubaie — Chief Nursing Officer" loading="lazy" />
+          </div>
+          <div class="leader-body">
+            <div class="leader-name" data-i18n="admin.cno_name">Mrs. Zainab Al-Rubaie</div>
+            <div class="leader-title" data-i18n="admin.cno_title">Chief Nursing Officer</div>
+          </div>
+        </div>
+        <div class="leader-card reveal reveal-delay-3">
+          <div class="leader-img-wrap">
+            <img src="https://randomuser.me/api/portraits/men/71.jpg" alt="Mr. Wissam Al-Tikriti — Chief Financial Officer" loading="lazy" />
+          </div>
+          <div class="leader-body">
+            <div class="leader-name" data-i18n="admin.cfo_name">Mr. Wissam Al-Tikriti</div>
+            <div class="leader-title" data-i18n="admin.cfo_title">Chief Financial Officer</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section" aria-labelledby="cta-admin">
+    <div class="container cta-content reveal">
+      <h2 class="cta-title" id="cta-admin" data-i18n="home.cta_title">Ready to Take the Next Step?</h2>
+      <p class="cta-subtitle">Get in touch with our administrative team for inquiries, billing, or feedback.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-cta btn-lg"><i data-lucide="mail" width="18" height="18"></i><span data-i18n="nav.contact">Contact Us</span></a>
+        <a href="appointments.html" class="btn btn-outline-white btn-lg"><i data-lucide="calendar-plus" width="18" height="18"></i><span data-i18n="common.book_appointment">Book Appointment</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="index.html" class="logo" style="margin-bottom:var(--space-4);display:inline-flex;"><div class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><div class="logo-text"><span class="logo-name" data-i18n="common.hospital_name">Al-Shifa Medical Center</span><span class="logo-tagline" data-i18n="common.hospital_tagline">Excellence in Healthcare</span></div></a><p class="footer-desc" data-i18n="about.intro_text">Providing world-class healthcare since 1995.</p><div class="footer-contact-row"><i data-lucide="map-pin" width="14" height="14"></i><span data-i18n="common.footer_address">Doctors' Street, Al-Harithiya, Baghdad, Iraq</span></div><div class="footer-contact-row"><i data-lucide="phone" width="14" height="14"></i><span data-i18n="common.footer_phone">+9647712345678</span></div><div class="footer-contact-row"><i data-lucide="mail" width="14" height="14"></i><span data-i18n="common.footer_email">info@alshifa-hospital.com</span></div><div class="footer-social" aria-label="Social media links"><a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="#" class="social-btn" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a><a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="#" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+      <div><h3 class="footer-col-title" data-i18n="common.footer_links_title">Quick Links</h3><ul class="footer-links"><li><a href="index.html" class="footer-link" data-i18n="nav.home">Home</a></li><li><a href="about.html" class="footer-link" data-i18n="nav.about">About</a></li><li><a href="clinics.html" class="footer-link" data-i18n="nav.clinics">Clinics</a></li><li><a href="doctors.html" class="footer-link" data-i18n="nav.doctors">Doctors</a></li><li><a href="appointments.html" class="footer-link" data-i18n="nav.appointments">Appointments</a></li><li><a href="contact.html" class="footer-link" data-i18n="nav.contact">Contact</a></li></ul></div>
+      <div><h3 class="footer-col-title" data-i18n="common.footer_services_title">Our Services</h3><ul class="footer-links"><li><a href="emergency.html" class="footer-link" data-i18n="nav.dept_emergency">Emergency</a></li><li><a href="labs.html" class="footer-link" data-i18n="nav.dept_labs">Laboratories</a></li><li><a href="radiology.html" class="footer-link" data-i18n="nav.dept_radiology">Radiology</a></li><li><a href="operating-rooms.html" class="footer-link" data-i18n="nav.dept_or">Operating Rooms</a></li><li><a href="pharmacy.html" class="footer-link" data-i18n="nav.dept_pharmacy">Pharmacy</a></li><li><a href="rooms.html" class="footer-link" data-i18n="nav.dept_rooms">Patient Rooms</a></li></ul></div>
+      <div><h3 class="footer-col-title" data-i18n="common.working_hours">Hours</h3><div class="footer-hours-row"><div class="footer-hours-item"><span class="footer-hours-label" data-i18n="common.hours_weekdays">Sun – Thu: 8:00 AM – 10:00 PM</span></div><div class="footer-hours-item" style="margin-top:var(--space-2);"><span class="footer-hours-label" data-i18n="common.hours_weekend">Fri – Sat: 9:00 AM – 5:00 PM</span></div><div class="footer-hours-item" style="margin-top:var(--space-2);"><span class="footer-hours-label" style="color:#80DEEA;" data-i18n="common.hours_emergency">Emergency: 24 / 7</span></div></div><div style="margin-top:var(--space-6);"><a href="appointments.html" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;"><i data-lucide="calendar-plus" width="14" height="14"></i><span data-i18n="common.book_appointment">Book</span></a></div></div>
+    </div>
+    <div class="footer-bottom"><span data-i18n="common.footer_copy">© 2025 Al-Shifa Medical Center. All Rights Reserved.</span><div class="footer-bottom-links"><a href="privacy.html" class="footer-bottom-link">Privacy Policy</a><a href="terms.html" class="footer-bottom-link">Terms of Use</a><a href="#" class="footer-bottom-link">Sitemap</a></div></div>
+  </div>
+</footer>
+<button class="back-to-top" aria-label="Back to top"><i data-lucide="chevron-up" width="20" height="20"></i></button>
+<script>lucide.createIcons();document.addEventListener('langchange',function(){lucide.createIcons();});</script>
+<script src="lang.js"></script><script src="main.js"></script>
+</body>
+</html>
